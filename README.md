@@ -107,3 +107,29 @@ Bu derste OpenCV görüntü işleme algoritmalarını kullanıcı dostu bir masa
 # 18.DERS
 
 Bu derste KVKK kapsamında görüntülerdeki kişisel verileri korumaya yönelik yüz ve plaka maskeleme (anonimleştirme) uygulaması geliştirdik. Yüz tespiti için Haar Cascade sınıflandırıcısını, plaka adaylarını yakalamak için ise bilateral filtre, Canny kenar tespiti, morfolojik kapama ve en-boy oranı filtrelerini bir arada kullandık. Tespit edilen bölgeleri bulanıklaştırma, pikselleştirme (mozaik) ve düz kapatma yöntemleriyle gizleyerek uygulamayı canlı kamera, bilgisayardan seçilen görseller ve yöntem karşılaştırma modu olmak üzere üç farklı senaryoda çalıştırdık.
+
+# 19.DERS
+
+Bu derste deniz ve su üstü ortamlarında hedef tespiti yapabilen çok katmanlı bir algılama sistemi geliştirdik. LAB renk uzayında CLAHE ile ışık dengeleme, su rengini otomatik öğrenme, güneş parlamalarını baskılama ve ufuk çizgisinin üstünü maskeleme adımlarını uygulayarak renk tabanlı hedef maskesi çıkardık. Ayrıca MOG2 arka plan çıkarıcı ile hareket tabanlı maske üretip iki yöntemin kesişimini aldık; klavyeden renk, hareket ve kesişim kipleri arasında geçiş yaparak, ufuk çizgisini ayarlayarak ve birincil hedefi maskelerle yan yana inceleyerek en sağlam tespiti gözlemledik.
+
+<img width="964" height="960" alt="image" src="https://github.com/user-attachments/assets/336322e4-b24d-48b9-9216-1a0c575e6609" />
+
+
+# 20.DERS
+
+Bu derste su üstü hedef tespitini çoklu nesne takibiyle birleştirip gerçek zamanlı bir otonom karar destek sistemine dönüştürdük. Tespit edilen birincil hedefin ekran merkezine göre sapmasından sola dön, sağa dön ve ileri git gibi yönlendirme komutları ürettik; kamera görüş açısı ve bilinen hedef boyu üzerinden yaklaşık mesafe ile hız (km/h) hesaplamalarını ekledik. Son olarak poligon tabanlı yasak bölge tanımlayıp ihlal anında görsel alarm üreten bir HUD arayüzü oluşturduk ve sistemin tüm komut, hız, mesafe ve ihlal verilerini telemetri kaydı olarak JSON dosyasına aktardık.
+
+<img width="960" height="962" alt="image" src="https://github.com/user-attachments/assets/03362cae-529f-41af-b86d-ab61f8f7e940" />
+
+# 21.DERS
+
+Bu derste klasik görüntü işleme yöntemlerinden derin öğrenme tabanlı nesne tespitine geçerek YOLOv8 modelini uygulamalı olarak inceledik. Seçilen görseller üzerinde farklı güven eşiği (conf) değerlerinin yanlış alarm ve kaçırılan tespit dengesine etkisini dörtlü karşılaştırma panelinde analiz ettik; ayrıca yolov8n ve yolov8s modellerini çıkarım süresi ve FPS bakımından kıyasladık. Canlı kamera ve video akışında ise anlık güven eşiği ayarı yapıp yalnızca trafik sınıflarını ya da tüm sınıfları göstererek gerçek zamanlı tespit ve sınıf bazlı sayım gerçekleştirdik.
+
+<img width="955" height="952" alt="image" src="https://github.com/user-attachments/assets/dd53dce5-ff29-4812-9674-25dd15ddd79a" />
+
+# 22.DERS
+
+Bu derste YOLOv8 ve ByteTrack takip algoritmasını bir araya getirerek gerçek zamanlı bir yol güvenliği ve trafik yoğunluğu analiz sistemi kurduk. Görüntü üzerine sol ve sağ şerit poligonları tanımlayıp her araç için kalıcı kimlik (ID), yörünge izi, anlık ve toplam benzersiz araç sayısı ile akıcı, orta ve yoğun şeklinde trafik durumu çıkardık. Çözünürlük ölçekleme ve klavyeden anlık değiştirilebilen kare atlama parametresiyle FPS performansını optimize ederken, analiz verilerini periyodik olarak JSON rapor dosyasına kaydettik.
+
+<img width="961" height="1022" alt="image" src="https://github.com/user-attachments/assets/d8afeb24-538e-4d4b-93a1-de701e3721b9" />
+
